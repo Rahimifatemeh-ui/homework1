@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Catalog</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .dashboard {
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .product-card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        .card-highlight {
+            border: 2px solid #2878d0;
+        }
+
+        .product-category {
+            color: #777;
+            font-size: 14px;
+        }
+
+        .product-title {
+            color: #222;
+            margin-bottom: 10px;
+        }
+
+        .product-description {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .price-section {
+            margin: 20px 0;
+        }
+
+        #current-price {
+            color: #16834a;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        #original-price {
+            color: #888;
+            margin-left: 10px;
+        }
+
+        .is-discounted {
+            text-decoration: line-through;
+        }
+
+        .product-badge {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 6px;
+            background-color: #eee;
+            margin-top: 10px;
+        }
+
+        .badge-sale {
+            background-color: #ffe1e1;
+            color: #c0392b;
+        }
+
+        .badge-out-of-stock {
+            background-color: #ddd;
+            color: #555;
+        }
+
+        #inventory-status {
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .low-stock {
+            color: #d97706;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="dashboard">
+
+        <article class="product-card" id="hero-product-card">
+
+            <p class="product-category" id="product-category">
+                Category
+            </p>
+
+            <h2 class="product-title" id="product-title">
+                Product Name
+            </h2>
+
+            <p class="product-description" id="product-description">
+                Product Description
+            </p>
+
+            <div class="price-section">
+                <span id="current-price">$0.00</span>
+                <span id="original-price">$0.00</span>
+            </div>
+
+            <div class="product-badge" id="product-badge">
+                Product Badge
+            </div>
+
+            <p id="inventory-status">
+                Inventory Status
+            </p>
+
+        </article>
+
+    </main>
+
+    <script src="catalog.js"></script>
+
+</body>
+</html>
